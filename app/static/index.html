@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalapatraAI · Palm Leaf Manuscript Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="stylesheet" href="/static/style.css?v=2">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🪶</text></svg>">
+</head>
+<body>
+<div id="drop-overlay"><div class="drop-card">📜 Drop your manuscript here</div></div>
+
+<header>
+  <div class="brand">
+    <span class="brand-mark">🪶</span>
+    <div>
+      <h1>Talapatra<span>AI</span></h1>
+      <p>Palm-leaf manuscript research assistant</p>
+    </div>
+  </div>
+  <div class="status" id="status"><span class="dot"></span> connecting…</div>
+</header>
+
+<main id="chat" aria-live="polite"></main>
+
+<div class="chips" id="chips">
+  <button data-msg="__sample__">✨ Try a sample</button>
+  <button data-msg="Denoise this manuscript">🧹 Denoise</button>
+  <button data-msg="Segment the text lines">📏 Segment lines</button>
+  <button data-msg="Transcribe this manuscript">📜 Transcribe</button>
+  <button data-msg="Detect damage and assess condition">🔍 Damage report</button>
+  <button data-msg="Run a full analysis">📋 Full analysis</button>
+</div>
+
+<footer>
+  <button id="attach" title="Upload a manuscript image">🖼️</button>
+  <input type="file" id="file-input" accept="image/*" hidden>
+  <div class="input-wrap">
+    <div id="pending-thumb" hidden><img alt="attached"><button id="clear-thumb">✕</button></div>
+    <input type="text" id="msg" placeholder="Ask about your manuscript… e.g. “transcribe this”"
+           autocomplete="off">
+  </div>
+  <button id="send" title="Send">➤</button>
+</footer>
+
+<div id="lightbox" hidden><img alt="full view"><span>click anywhere to close</span></div>
+
+<script src="/static/app.js?v=2"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+# --- Generated / reproducible data (regenerate with scripts/) ---
+data/synthetic/        # 64k+ procedurally generated leaves + word crops (~640 MB)
+data/raw/              # real datasets fetched by scripts/download_datasets.py
+results/
+
+# --- Python ---
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# --- Runtime / logs ---
+logs.txt
+*.log
+
+# --- Editor / tooling ---
+.claude/
+.idea/
+.vscode/
+*.swp
+.DS_Store

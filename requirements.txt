@@ -1,0 +1,23 @@
+# Core
+numpy>=1.26
+scipy>=1.11
+opencv-python>=4.8
+Pillow>=10.0
+
+# Deep learning (install the CUDA build matching your driver, e.g.
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121 )
+torch>=2.2
+torchvision>=0.17
+
+# Text shaping for synthetic Devanagari rendering
+uharfbuzz>=0.39
+freetype-py>=2.4
+
+# Serving
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+
+# Optional: real-dataset downloads
+requests>=2.31
+tqdm>=4.66
